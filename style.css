@@ -1,6 +1,6 @@
 :root{
     --primary:#d96b2c;
-    --primary-opacity:#d96b2ce6;
+    --primary-opacity:#d96b2c8e;
     --secondary:#4b5936;
     --tertiary:#3a3a3a;
     --primary-font: "Arial", system-ui;
@@ -36,11 +36,18 @@ html,body{
 
 .backdrop{
     position:absolute;
+    object-fit: cover;
     top:0;
+    height:100%;
     width:100%;
     z-index:-1;
 }
-
+.featured-video{
+    width:95%;
+    margin:1vw auto;
+    border-radius: 5vw;
+    padding:2vw;
+}
 header{
     display: flex;
     width: 100%;
@@ -131,26 +138,37 @@ section{
 }
 
 h1{
-    margin:0vw;
+    margin:0vw auto;
+    width:fit-content;
     text-align: center;
     text-decoration: none;
-    color: var(--secondary);
+    color: #ffffff;
     border-radius: 5vw;
     padding: 1vw;
     font-family: var(--primary-font);
     font-size: 8vw;
-    filter: drop-shadow(0 0 0.2rem #ffffff);
+    filter: drop-shadow(0 0 2rem #000000);
+    transition: color 4s;
+    &:hover{
+        color: var(--primary);
+    }
 }
 
 h2{
-    margin:0vw;
+    margin:0vw auto;
+    width:fit-content;
     text-align: center;
     text-decoration: none;
-    color: var(--tertiary);
+    color: #ffffff;
+    border-radius: 5vw;
     padding: 1vw;
     font-family: var(--primary-font);
-    font-size: 5vw;
-    filter: drop-shadow(0 0 0.2rem #ffffff);
+    font-size: 4vw;
+    filter: drop-shadow(0 0 2rem #000000);
+    transition: color 4s;
+    &:hover{
+        color: var(--primary);
+    }
 }
 
 h3{
@@ -160,6 +178,7 @@ h3{
     padding: 1vw;
     font-family: var(--primary-font);
     font-size: 3vw;
+    margin:0vw;
 }
 
 p{
@@ -168,9 +187,9 @@ p{
     color: #f3f3f3;
     border-radius: 5vw;
     padding:2vw;
-    margin: 2vw;
     font-family: var(--primary-font);
     font-size: 2vw;
+    margin:0vw;
 }
 
 .menu-grid{
@@ -196,6 +215,9 @@ p{
     &:hover{
         background:var(--primary);
         h3{
+            color: #ffffff;
+        }
+        p{
             color: #000000;
         }
     }
