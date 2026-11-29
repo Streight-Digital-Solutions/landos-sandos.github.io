@@ -19,7 +19,7 @@
     display: none;
     left: -6vh;
     top:10.5vh;
-    z-index: 5;
+    z-index: 1;
     a{
         padding: 2vw;
         line-height: 10vh;
@@ -126,7 +126,8 @@ section{
     background: var(--primary-opacity);
     border-radius: 5vw;
     width:90%;
-    z-index: -1;
+    height:fit-content;
+    z-index: 1;
 }
 
 h1{
@@ -175,18 +176,21 @@ p{
 .menu-grid{
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+    z-index: 2;
 }
 
 .menu-item{
     margin: 2vw;
-    background:#00000084 ;
+    background:#00000084;
     border-radius: 5vw;
     width: auto;
+    z-index: 2;
     img{
         border-radius:2vw;
         display: block;
         margin:2vw auto;
-        width: fit-content;
+        width: 80%;
+        height: fit-content;
         
     }
     &:hover{
@@ -213,7 +217,7 @@ a{
 
 footer {
     height:fit-content;
-    position: fixed;
+    position: relative;
     bottom:0;
     display:block;
     background: #ebeaea;
