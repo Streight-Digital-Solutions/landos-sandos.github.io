@@ -2,10 +2,15 @@
 <svg
    id="Layer_1"
    data-name="Layer 1"
-   viewBox="0 0 106.53 122.88"
+   viewBox="0 0 100 114.89284"
    version="1.1"
    sodipodi:docname="bag.svg"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   width="100"
+   height="114.89284"
+   inkscape:export-filename="bag.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -21,19 +26,19 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="14.770508"
-     inkscape:cx="53.247999"
-     inkscape:cy="61.439999"
-     inkscape:window-width="3840"
-     inkscape:window-height="2054"
-     inkscape:window-x="2869"
-     inkscape:window-y="-11"
+     inkscape:zoom="3.692627"
+     inkscape:cx="44.548231"
+     inkscape:cy="55.109817"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
      inkscape:window-maximized="1"
      inkscape:current-layer="Layer_1" />
   <title
      id="title1">shopping-bag</title>
   <path
-     d="M4.93,30.34H27.41V25.76a25.77,25.77,0,0,1,51.53,0v4.58H101.6a4.91,4.91,0,0,1,3.47,1.45h0a4.9,4.9,0,0,1,1.44,3.48v69.9a17.75,17.75,0,0,1-17.7,17.7H17.7A17.75,17.75,0,0,1,0,105.18V35.28A4.91,4.91,0,0,1,1.45,31.8h0a4.91,4.91,0,0,1,3.47-1.45Zm28.76,0h39V25.76a19.49,19.49,0,0,0-39,0v4.58Zm-6.28,13V36.62H6.28v62h94V36.62H78.94v6.76a6.48,6.48,0,1,1-6.28-.12V36.62h-39v6.71a6.48,6.48,0,1,1-6.28,0Z"
+     d="M 4.6286729,28.018378 H 25.73467 v -4.300065 a 24.194909,24.194909 0 0 1 48.380429,0 v 4.300065 h 21.274995 a 4.6098953,4.6098953 0 0 1 3.25791,1.361375 v 0 a 4.6005065,4.6005065 0 0 1 1.351986,3.267298 V 98.274685 A 16.6651,16.6651 0 0 1 83.381834,114.89284 H 16.618156 A 16.6651,16.6651 0 0 1 0,98.284074 V 32.65644 a 4.6098953,4.6098953 0 0 1 1.3613744,-3.267299 v 0 a 4.6098953,4.6098953 0 0 1 3.2579097,-1.361374 z m 27.0021571,0 h 36.616276 v -4.300065 a 18.308138,18.308138 0 0 0 -36.616276,0 z M 25.73467,40.223804 V 33.914538 H 5.8961594 v 58.21049 H 94.150774 V 33.914538 H 74.115099 v 6.346821 A 6.0839352,6.0839352 0 1 1 68.21894,40.148693 V 33.914538 H 31.602663 v 6.299877 a 6.0839352,6.0839352 0 1 1 -5.896159,0 z"
      id="path1"
-     style="fill:#000000;fill-opacity:1" />
+     style="fill:#000000;fill-opacity:1;stroke-width:0.938879" />
 </svg>
