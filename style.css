@@ -345,9 +345,9 @@ footer {
     padding:1vw;
     font-family: var(--primary-font);
     text-align: center;
-    font-size: 2vh;
+    font-size: 2vw;
     .inline-link{
-        font-size: 2vh;
+        font-size: 2vw;
         margin:0vw auto;
         text-decoration: none;
         color: var(--primary);
@@ -368,9 +368,9 @@ footer {
     margin:0 auto;
 }
 .social-icon{
-    height:5vw;
-    width:5vw;
-    margin:2vw;
+    height:3vw;
+    width:3vw;
+    margin:1.2vw;
     &:hover{
         fill:#d96b2c;
     }
