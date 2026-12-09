@@ -5,6 +5,11 @@ DESIGN COMPANY: Streight Digital Solutions
 
 
 /*------------------- ROOT STYLES -------------------*/
+*{
+    margin:0;
+    padding:0;
+}
+
 :root{
     --primary:#d96b2c;
     --primary-opacity:#d96b2c8e;
@@ -123,6 +128,9 @@ a{
     &:hover{
         color: var(--primary);
     }
+}
+p{
+    padding:4vw;
 }
 
 
@@ -306,6 +314,7 @@ nav a.active{
         }
     }
 }
+
 .order-btn{
     padding:2vw;
     border-radius:2vw;
@@ -403,7 +412,7 @@ footer {
         height:5vw;
     }
     h1{
-        font-size: 20vw;
+        font-size: 15vw;
     }
     h2{
         font-size: 10vw;
@@ -455,6 +464,8 @@ footer {
     .menu-icon-wrapper{
         display:block;
     }
+    /* HOME PAGE */
+
 
     /* MENU PAGE */
     .menu-grid{
