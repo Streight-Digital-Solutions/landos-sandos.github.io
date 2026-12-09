@@ -411,21 +411,27 @@ footer {
         width:5vw;
         height:5vw;
     }
+
     h1{
         font-size: 15vw;
     }
+
     h2{
         font-size: 10vw;
     }
+
     h3{
         font-size: 9vw;
     }
+
     p{
         font-size: 5vw;
     }
+
     a{
         font-size: 8vw;
     }
+
     .backdrop{
         height:100%;
     }
@@ -456,11 +462,13 @@ footer {
             filter: drop-shadow(0 0 0.2rem #000000);
         }
     }
+
     .logo-wrapper{
         width:60%;
         justify-content: center;
         text-align: center;
     }
+
     .menu-icon-wrapper{
         display:block;
     }
@@ -471,7 +479,20 @@ footer {
     .menu-grid{
     grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
     }
+
     .menu-item img{
         margin:5vw auto;
+    }
+
+    /* FOOTER */
+    .social-icon{
+        height:8vw;
+        width:8vw;
+    }
+    .copyright{
+        font-size: 5vw;
+        a.inline-link{
+            font-size: 5vw; 
+        }
     }
 }
