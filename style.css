@@ -316,6 +316,7 @@ nav a.active{
     background: #fcfcfc;
     color:var(--primary);
     border: none;
+    font-size: 2vw;
     &:hover{
         background: #000000;
         color: var(--primary);
